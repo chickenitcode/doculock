@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+*.pem
+
+# Env
+.env
+.env.*
+
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Move build
+doculock/build/
+doculock/traces/
+doculock/.trace
+doculock/.coverage*

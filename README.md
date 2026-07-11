@@ -12,6 +12,30 @@ DocuLock la du an notarize tai lieu tren blockchain Sui. He thong gom 2 phan:
 - Tra ve `objectId` va `digest` giao dich de theo doi.
 - Xac minh tai lieu bang cach bam lai file va so sanh voi hash da luu on-chain.
 
+## Tech stack
+
+### Blockchain / Smart contract (`doculock`)
+
+| Cong nghe | Vai tro |
+| --- | --- |
+| [Sui](https://sui.io) (testnet) | Blockchain luu proof tai lieu on-chain |
+| [Move](https://docs.sui.io/concepts/sui-move-concepts) (edition `2024.beta`) | Ngon ngu smart contract |
+| Sui Framework | Dependency on-chain (`framework/testnet`) |
+| Sui CLI | Build, test, publish Move package |
+
+### Frontend (`doculock-fe`)
+
+| Cong nghe | Vai tro |
+| --- | --- |
+| [Next.js](https://nextjs.org) 16 (App Router) | Framework web |
+| [React](https://react.dev) 19 | UI library |
+| [TypeScript](https://www.typescriptlang.org) 5 | Type safety |
+| [Tailwind CSS](https://tailwindcss.com) 4 | Styling |
+| [`@mysten/dapp-kit`](https://sdk.mystenlabs.com/dapp-kit) | Ket noi vi Sui, ky/thuc thi giao dich |
+| [`@mysten/sui`](https://sdk.mystenlabs.com/typescript) | Sui SDK (Transaction, client) |
+| [`@tanstack/react-query`](https://tanstack.com/query) 5 | Cache/state cho dapp-kit |
+| Web Crypto API (`SubtleCrypto`) | Bam SHA-256 file tren trinh duyet |
+
 ## Cau truc thu muc
 
 ```text
